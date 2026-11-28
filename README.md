@@ -1,4 +1,5 @@
 # Dario Sec
+
 `Computer Science Student | Information Security & Linux Systems`
 
 I am a student focused on Unix system administration and practical defensive security. I maintain a personal Arch Linux environment to study operating system internals, telemetry collection, and log analysis.
