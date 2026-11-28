@@ -12,7 +12,7 @@ I am a student focused on Unix system administration and practical defensive sec
   * Centralized SIEM infrastructure deployment and threat detection engineering.
   * Contains full technical documentation, architecture details, and attack simulation logs (MITRE ATT&CK mapping).
 
-  * 📁 **[pec-gateway-filter](https://github.com/dario-sec/pec-gateway-filter)** 🚧
+* 📁 **[pec-gateway-filter](https://github.com/dario-sec/pec-gateway-filter)** 🚧
   * Simulated mail gateway that filters certified email (PEC) sent to a school office, assigning a 0-100 risk score across network, sender identity and content layers.
   * Built with Python, FastAPI and Pydantic. Work in progress.
 
